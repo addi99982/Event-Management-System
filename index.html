@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Role Selection Page -->
+    <div id="roleSelectionPage" class="page active">
+        <div class="role-selection-container">
+            <h1>Event Management System</h1>
+            <p class="subtitle">Select your role to continue</p>
+            <div class="role-buttons-wrapper">
+                <div class="role-buttons">
+                    <button class="role-btn faculty-btn" id="facultyRoleBtn">
+                        <div class="role-icon">👨‍🏫</div>
+                        <div class="role-name">Faculty</div>
+                        <div class="role-desc">Manage events & attendance</div>
+                    </button>
+                    <button class="role-btn student-btn" id="studentRoleBtn">
+                        <div class="role-icon">👨‍🎓</div>
+                        <div class="role-name">Student</div>
+                        <div class="role-desc">Register & attend events</div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Faculty Login Page -->
+    <div id="facultyLoginPage" class="page">
+        <div class="login-container">
+            <div class="role-badge">Faculty</div>
+            <h1>Faculty Login</h1>
+            <form id="facultyLoginForm">
+                <div class="form-group">
+                    <label for="facultyUsername">Username:</label>
+                    <input type="text" id="facultyUsername" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="facultyPassword">Password:</label>
+                    <input type="password" id="facultyPassword" name="password" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Login</button>
+            </form>
+            <div class="login-options">
+                <p class="forgot-password"><a href="#" id="facultyForgotLink">Forgot Password?</a></p>
+                <p class="signup-link">Don't have an account? <a href="#" id="facultySignupLink">Sign up here</a></p>
+            </div>
+            <button class="btn-back" id="backFromFacultyLogin">← Back to Role Selection</button>
+        </div>
+    </div>
+
+    <!-- Faculty Forgot Password Page -->
+    <div id="facultyForgotPasswordPage" class="page">
+        <div class="forgot-password-container">
+            <div class="role-badge">Faculty</div>
+            <h1>Reset Password</h1>
+            <p class="forgot-desc">Enter your username or email to receive password reset instructions</p>
+            <form id="facultyForgotForm">
+                <div class="form-group">
+                    <label for="facultyForgotUsername">Username or Email:</label>
+                    <input type="text" id="facultyForgotUsername" name="usernameOrEmail" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Reset Link</button>
+            </form>
+            <button class="btn-back" id="backFromFacultyForgot">← Back to Login</button>
+        </div>
+    </div>
+
+    <!-- Faculty Signup Page -->
+    <div id="facultySignupPage" class="page">
+        <div class="signup-container">
+            <div class="role-badge">Faculty</div>
+            <h1>Faculty Registration</h1>
+            <form id="facultySignupForm">
+                <div class="form-group">
+                    <label for="facultySignupUsername">Username:</label>
+                    <input type="text" id="facultySignupUsername" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="facultySignupEmail">Email:</label>
+                    <input type="email" id="facultySignupEmail" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="facultySignupDept">Department:</label>
+                    <input type="text" id="facultySignupDept" name="department" required>
+                </div>
+                <div class="form-group">
+                    <label for="facultySignupPassword">Password:</label>
+                    <input type="password" id="facultySignupPassword" name="password" required>
+                </div>
+                <div class="form-group">
+                    <label for="facultySignupConfirmPassword">Confirm Password:</label>
+                    <input type="password" id="facultySignupConfirmPassword" name="confirmPassword" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Sign Up</button>
+            </form>
+            <p class="login-link">Already have an account? <a href="#" id="facultyLoginLink">Login here</a></p>
+            <button class="btn-back" id="backFromFacultySignup">← Back to Role Selection</button>
+        </div>
+    </div>
+
+    <!-- Student Login Page -->
+    <div id="studentLoginPage" class="page">
+        <div class="login-container">
+            <div class="role-badge student">Student</div>
+            <h1>Student Login</h1>
+            <form id="studentLoginForm">
+                <div class="form-group">
+                    <label for="studentUsername">Username/Roll Number:</label>
+                    <input type="text" id="studentUsername" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="studentPassword">Password:</label>
+                    <input type="password" id="studentPassword" name="password" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Login</button>
+            </form>
+            <div class="login-options">
+                <p class="forgot-password"><a href="#" id="studentForgotLink">Forgot Password?</a></p>
+                <p class="signup-link">Don't have an account? <a href="#" id="studentSignupLink">Sign up here</a></p>
+            </div>
+            <button class="btn-back" id="backFromStudentLogin">← Back to Role Selection</button>
+        </div>
+    </div>
+
+    <!-- Student Forgot Password Page -->
+    <div id="studentForgotPasswordPage" class="page">
+        <div class="forgot-password-container">
+            <div class="role-badge student">Student</div>
+            <h1>Reset Password</h1>
+            <p class="forgot-desc">Enter your username or email to receive password reset instructions</p>
+            <form id="studentForgotForm">
+                <div class="form-group">
+                    <label for="studentForgotUsername">Username or Email:</label>
+                    <input type="text" id="studentForgotUsername" name="usernameOrEmail" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Reset Link</button>
+            </form>
+            <button class="btn-back" id="backFromStudentForgot">← Back to Login</button>
+        </div>
+    </div>
+
+    <!-- Student Signup Page -->
+    <div id="studentSignupPage" class="page">
+        <div class="signup-container">
+            <div class="role-badge student">Student</div>
+            <h1>Student Registration</h1>
+            <form id="studentSignupForm">
+                <div class="form-group">
+                    <label for="studentSignupUsername">Username/Roll Number:</label>
+                    <input type="text" id="studentSignupUsername" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="studentSignupEmail">Email:</label>
+                    <input type="email" id="studentSignupEmail" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="studentSignupName">Full Name:</label>
+                    <input type="text" id="studentSignupName" name="fullName" required>
+                </div>
+                <div class="form-group">
+                    <label for="studentSignupDept">Department:</label>
+                    <input type="text" id="studentSignupDept" name="department" required>
+                </div>
+                <div class="form-group">
+                    <label for="studentSignupPassword">Password:</label>
+                    <input type="password" id="studentSignupPassword" name="password" required>
+                </div>
+                <div class="form-group">
+                    <label for="studentSignupConfirmPassword">Confirm Password:</label>
+                    <input type="password" id="studentSignupConfirmPassword" name="confirmPassword" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Sign Up</button>
+            </form>
+            <p class="login-link">Already have an account? <a href="#" id="studentLoginLink">Login here</a></p>
+            <button class="btn-back" id="backFromStudentSignup">← Back to Role Selection</button>
+        </div>
+    </div>
+
+    <!-- Faculty Dashboard Page -->
+    <div id="facultyDashboardPage" class="page">
+        <nav class="navbar faculty-navbar">
+            <div class="navbar-brand">📚 Faculty Dashboard</div>
+            <div class="navbar-menu">
+                <button id="facultyCreateBtn" class="nav-btn active">Create Event</button>
+                <button id="facultyManageBtn" class="nav-btn">Manage Events</button>
+                <button id="facultyAttendanceBtn" class="nav-btn">Check Attendance</button>
+                <button id="facultyLogoutBtn" class="nav-btn logout">Logout</button>
+            </div>
+        </nav>
+
+        <div class="container">
+            <div class="welcome-section faculty">
+                <h2>Welcome, <span id="facultyName">Faculty</span>!</h2>
+                <p>Department: <span id="facultyDept">-</span></p>
+            </div>
+
+            <!-- Create Event Section -->
+            <div id="facultyCreateSection" class="section active">
+                <h3>Create New Event</h3>
+                <form id="facultyCreateEventForm" class="create-event-form">
+                    <div class="form-group">
+                        <label for="facEventName">Event Name:</label>
+                        <input type="text" id="facEventName" name="eventName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="facEventDate">Date:</label>
+                        <input type="date" id="facEventDate" name="eventDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="facEventTime">Time:</label>
+                        <input type="time" id="facEventTime" name="eventTime" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="facEventLocation">Location:</label>
+                        <input type="text" id="facEventLocation" name="eventLocation" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="facEventCategory">Category:</label>
+                        <input type="text" id="facEventCategory" name="eventCategory" placeholder="e.g., Workshop, Seminar, Conference" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="facEventDescription">Description:</label>
+                        <textarea id="facEventDescription" name="eventDescription" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-success">Create Event</button>
+                </form>
+            </div>
+
+            <!-- Manage Events Section -->
+            <div id="facultyManageSection" class="section">
+                <h3>Manage Your Events</h3>
+                <div id="facultyEventsList" class="events-list">
+                    <!-- Faculty's events will be loaded here -->
+                </div>
+            </div>
+
+            <!-- Check Attendance Section -->
+            <div id="facultyAttendanceSection" class="section">
+                <h3>Event Attendance Records</h3>
+                <div id="facultyAttendanceList" class="attendance-list">
+                    <!-- Attendance records will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Student Dashboard Page -->
+    <div id="studentDashboardPage" class="page">
+        <nav class="navbar student-navbar">
+            <div class="navbar-brand">🎓 Student Dashboard</div>
+            <div class="navbar-menu">
+                <button id="studentExploreBtn" class="nav-btn active">Explore Events</button>
+                <button id="studentRegisteredBtn" class="nav-btn">Registered Events</button>
+                <button id="studentAttendanceRecordBtn" class="nav-btn">My Attendance</button>
+                <button id="studentLogoutBtn" class="nav-btn logout">Logout</button>
+            </div>
+        </nav>
+
+        <div class="container">
+            <div class="welcome-section student">
+                <h2>Welcome, <span id="studentName">Student</span>!</h2>
+                <p>Roll Number: <span id="studentRoll">-</span></p>
+            </div>
+
+            <!-- Explore Events Section -->
+            <div id="studentExploreSection" class="section active">
+                <h3>Available Events</h3>
+                <div class="filter-section">
+                    <input type="text" id="eventSearchInput" placeholder="Search events..." class="search-input">
+                </div>
+                <div id="studentExploreList" class="events-list">
+                    <!-- Available events will be loaded here -->
+                </div>
+            </div>
+
+            <!-- Registered Events Section -->
+            <div id="studentRegisteredSection" class="section">
+                <h3>Your Registered Events</h3>
+                <div id="studentRegisteredList" class="events-list">
+                    <!-- Registered events will be loaded here -->
+                </div>
+            </div>
+
+            <!-- Attendance Record Section -->
+            <div id="studentAttendanceRecordSection" class="section">
+                <h3>Your Attendance Record</h3>
+                <div id="studentAttendanceRecordList" class="attendance-list">
+                    <!-- Attendance records will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mark Attendance Modal (Faculty) -->
+    <div id="markAttendanceModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Mark Attendance</h2>
+            <div id="studentListForAttendance" class="student-attendance-list">
+                <!-- Students will be listed here -->
+            </div>
+            <button class="btn btn-success" id="submitAttendanceBtn">Save Attendance</button>
+        </div>
+    </div>
+
+    <!-- Password Reset Success Modal -->
+    <div id="resetSuccessModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="success-message">
+                <div class="success-icon">✓</div>
+                <h2>Password Reset</h2>
+                <p id="resetMessage">Your temporary password has been generated!</p>
+                <button class="btn btn-primary" id="resetSuccessBtn">Back to Login</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
